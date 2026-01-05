@@ -1,0 +1,9 @@
+.col-md-3 .card:hover {
+    background-color: rgb(81, 75, 75);
+    color: aliceblue;
+.btn{
+        background-color: rgb(32, 163, 32);
+        -webkit-text-stroke-color: green 2px;
+    }
+}
+
